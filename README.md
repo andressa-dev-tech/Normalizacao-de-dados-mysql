@@ -20,6 +20,6 @@ Projeto acadêmico desenvolvido para aplicação dos conceitos de modelagem e no
 ![Normalizacao-2fn](modelo-2fn%20.png)
 
 ## Diagrama- Entidade Relacionamento 
-![Diagrama-ER](Modelo diagrama-ER.jpeg)
+![Diagrama-ER](DER.jpeg)
 
 
