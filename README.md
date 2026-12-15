@@ -6,3 +6,6 @@ Projeto Acadêmico: Normalização e Modelagem de Banco de Dados utilizando MySQ
 
 ## Normalizacao-2fn
 ![Normalizacao-2fn](modelo-2fn%20.png)
+
+## Diagrama ER
+![Diagrama-er](diagrama-ER.png)
